@@ -1,0 +1,12 @@
+// Create these one at a time in Power BI Desktop, in the Backtest table.
+MAE = AVERAGE(Backtest[AbsErrorUSDMillions])
+RMSE = SQRT(AVERAGE(Backtest[SquaredError]))
+WAPE = DIVIDE(SUM(Backtest[AbsErrorUSDMillions]), SUMX(Backtest, ABS(Backtest[actual])))
+Bias % = DIVIDE(SUM(Backtest[ErrorUSDMillions]), SUMX(Backtest, ABS(Backtest[actual])))
+Prediction Count = COUNTROWS(Backtest)
+Issue Versions = DISTINCTCOUNT(Backtest[ForecastVersion])
+Original WAPE = DIVIDE(SUMX(AdjustmentScenario, ABS(AdjustmentScenario[OriginalRevenueUSDMillions]-AdjustmentScenario[ActualRevenueUSDMillions])), SUMX(AdjustmentScenario, ABS(AdjustmentScenario[ActualRevenueUSDMillions])))
+Adjusted WAPE = DIVIDE(SUMX(AdjustmentScenario, ABS(AdjustmentScenario[AdjustedRevenueUSDMillions]-AdjustmentScenario[ActualRevenueUSDMillions])), SUMX(AdjustmentScenario, ABS(AdjustmentScenario[ActualRevenueUSDMillions])))
+// Avoid adding actuals across different models or horizons.
+Actual per point = IF(HASONEVALUE(Backtest[ForecastKey]), MAX(Backtest[actual]), BLANK())
+Forecast per point = IF(HASONEVALUE(Backtest[ForecastKey]), MAX(Backtest[forecast]), BLANK())

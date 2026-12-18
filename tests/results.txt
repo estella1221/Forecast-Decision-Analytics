@@ -1,0 +1,14 @@
+test_approval (test_portfolio.TestPortfolio.test_approval) ... ok
+test_counts (test_portfolio.TestPortfolio.test_counts) ... ok
+test_duplicate_approval (test_portfolio.TestPortfolio.test_duplicate_approval) ... ok
+test_immutability (test_portfolio.TestPortfolio.test_immutability) ... ok
+test_invalid (test_portfolio.TestPortfolio.test_invalid) ... ok
+test_manifest (test_portfolio.TestPortfolio.test_manifest) ... ok
+test_metric (test_portfolio.TestPortfolio.test_metric) ... ok
+test_rejection (test_portfolio.TestPortfolio.test_rejection) ... ok
+test_submit_retry (test_portfolio.TestPortfolio.test_submit_retry) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.012s
+
+OK

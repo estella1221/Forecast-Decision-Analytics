@@ -1,0 +1,13 @@
+Title,TargetMonth,ForecastVersion,Model,OriginalRevenueUSDMillions,ActualRevenueUSDMillions,Horizon,RecordType,Unit,AdjustedRevenueUSDMillions,Scenario
+USGROCERY_2025-10_2025-11_holt-winters,2025-11,2025-10,Holt-Winters,77197.553939,77026.0,1,Historical replay,USD Millions,81057.43163595001,Synthetic +5% (not real approvals)
+USGROCERY_2025-10_2025-12_holt-winters,2025-12,2025-10,Holt-Winters,81597.642618,79894.0,2,Historical replay,USD Millions,85677.5247489,Synthetic +5% (not real approvals)
+USGROCERY_2025-10_2026-01_holt-winters,2026-01,2025-10,Holt-Winters,76846.525665,76992.0,3,Historical replay,USD Millions,80688.85194825,Synthetic +5% (not real approvals)
+USGROCERY_2026-01_2026-02_holt-winters,2026-02,2026-01,Holt-Winters,71103.500705,68687.0,1,Historical replay,USD Millions,74658.67574025001,Synthetic +5% (not real approvals)
+USGROCERY_2026-01_2026-03_holt-winters,2026-03,2026-01,Holt-Winters,78468.575009,75493.0,2,Historical replay,USD Millions,82392.00375945,Synthetic +5% (not real approvals)
+USGROCERY_2026-01_2026-04_holt-winters,2026-04,2026-01,Holt-Winters,76111.671345,75045.0,3,Historical replay,USD Millions,79917.25491224999,Synthetic +5% (not real approvals)
+USGROCERY_2026-04_2026-05_holt-winters,2026-05,2026-04,Holt-Winters,79072.217671,79793.0,1,Historical replay,USD Millions,83025.82855455001,Synthetic +5% (not real approvals)
+USGROCERY_2026-04_2026-06_holt-winters,2026-06,2026-04,Holt-Winters,76520.397263,75534.0,2,Historical replay,USD Millions,80346.41712615002,Synthetic +5% (not real approvals)
+USGROCERY_2026-04_2026-07_holt-winters,2026-07,2026-04,Holt-Winters,78834.391652,78734.0,3,Historical replay,USD Millions,82776.11123460002,Synthetic +5% (not real approvals)
+USGROCERY_2026-07_2026-08_holt-winters,2026-08,2026-07,Holt-Winters,78013.064796,77619.0,1,Historical replay,USD Millions,81913.7180358,Synthetic +5% (not real approvals)
+USGROCERY_2026-07_2026-09_holt-winters,2026-09,2026-07,Holt-Winters,75080.160849,75762.0,2,Historical replay,USD Millions,78834.16889145001,Synthetic +5% (not real approvals)
+USGROCERY_2026-07_2026-10_holt-winters,2026-10,2026-07,Holt-Winters,77172.725711,78685.0,3,Historical replay,USD Millions,81031.36199655001,Synthetic +5% (not real approvals)

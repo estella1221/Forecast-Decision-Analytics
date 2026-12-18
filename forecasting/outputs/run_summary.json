@@ -1,0 +1,12 @@
+{
+  "n_obs": 418,
+  "start": "1992-01-01",
+  "end": "2026-10-01",
+  "selected_model": "Holt-Winters",
+  "validation_origins": 15,
+  "holdout_origins": 4,
+  "holdout_interval_coverage": 0.5833333333333334,
+  "include_xgb": true,
+  "seed": 42,
+  "units": "USD millions"
+}
